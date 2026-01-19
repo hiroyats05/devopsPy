@@ -1,3 +1,6 @@
+
+> ⚠️ **This library is under active development and not production ready. Breaking changes may occur.**
+
 # devopsPy
 
 Automate the creation of CI/CD pipelines, Dockerfile, and docker-compose for Python projects, with local lint and test execution.
